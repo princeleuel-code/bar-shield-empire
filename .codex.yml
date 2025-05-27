@@ -1,0 +1,11 @@
+sandboxes:
+  max_ram: 8Gi
+  max_disk: 5Gi
+  timeout_minutes: 15
+
+pull_request:
+  base_branch: main
+  reviewers: ["prince"]
+
+telemetry:
+  wandb_project: bar-shield-codex
