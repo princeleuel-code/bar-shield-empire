@@ -1,0 +1,93 @@
+:root {
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+  color: #0d0f10;
+  background-color: #f7f8fa;
+  line-height: 1.6;
+  font-weight: 400;
+}
+
+.app {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 3rem 1.25rem 4rem;
+}
+
+.hero {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.badge {
+  display: inline-block;
+  padding: 0.35rem 0.75rem;
+  border-radius: 9999px;
+  background: #e8f3ff;
+  color: #0a4ea1;
+  font-weight: 600;
+  font-size: 0.9rem;
+  letter-spacing: 0.02em;
+}
+
+h1 {
+  font-size: 2.8rem;
+  margin: 0.6rem 0 0.4rem;
+}
+
+.lede {
+  max-width: 640px;
+  margin: 0 auto 1.5rem;
+  color: #2d333a;
+}
+
+.cta-row {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.75rem 1.5rem;
+  border-radius: 10px;
+  font-weight: 600;
+  text-decoration: none;
+  border: 2px solid transparent;
+}
+
+.button.primary {
+  background: linear-gradient(135deg, #3b82f6, #1d4ed8);
+  color: white;
+  box-shadow: 0 12px 30px rgba(59, 130, 246, 0.25);
+}
+
+.button.ghost {
+  border-color: #cfd7e3;
+  color: #0d0f10;
+  background: white;
+}
+
+.pillars {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+}
+
+.pillars article {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 14px;
+  border: 1px solid #e4e7ec;
+  box-shadow: 0 12px 40px rgba(15, 23, 42, 0.05);
+}
+
+.pillars h2 {
+  margin: 0 0 0.35rem;
+  font-size: 1.2rem;
+}
+
+.pillars p {
+  margin: 0;
+  color: #3b414a;
+}
