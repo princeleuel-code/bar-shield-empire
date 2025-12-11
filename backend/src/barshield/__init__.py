@@ -1,0 +1,1 @@
+"""Bar Shield backend package."""
